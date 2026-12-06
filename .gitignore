@@ -1,0 +1,32 @@
+# Gradle
+.gradle/
+build/
+out/
+run/
+run-data/
+logs/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+.classpath
+.project
+.settings/
+bin/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Minecraft
+saves/
+crash-reports/
+options.txt
+
+# Generated
+src/generated/
+mcmodsrepo/

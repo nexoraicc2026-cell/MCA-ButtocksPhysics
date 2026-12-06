@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "com.mcabutt.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "GeneticsMixin"
+  ],
+  "client": [
+    "VillagerEditorScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

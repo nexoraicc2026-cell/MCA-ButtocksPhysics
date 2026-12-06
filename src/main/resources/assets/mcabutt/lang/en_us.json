@@ -1,0 +1,32 @@
+{
+  "mod.mcabutt.name": "MCA: Buttocks Physics",
+
+  "gui.villager_editor.page.buttock_extra": "Buttocks",
+
+  "gene.buttocksize": "Size",
+  "gene.buttockseparation": "Separation",
+  "gene.buttockheight": "Height",
+  "gene.buttockdepth": "Depth",
+  "gene.buttockrotation": "Rotation",
+  "gene.buttockgrowth": "Development",
+  "gene.buttockinitialized": "Appearance Set",
+
+  "mcabutt.config.size": "Butt Size",
+  "mcabutt.config.size.tooltip": "Overall scale of the buttocks. 0.5 is small, 1.0 is average, 1.5+ is large.",
+  "mcabutt.config.separation": "Separation",
+  "mcabutt.config.separation.tooltip": "How far apart the left and right cheeks sit.",
+  "mcabutt.config.height": "Height",
+  "mcabutt.config.height.tooltip": "Vertical position offset of the buttocks.",
+  "mcabutt.config.depth": "Depth / Projection",
+  "mcabutt.config.depth.tooltip": "How far the buttocks project outward.",
+  "mcabutt.config.rotation": "Rotation",
+  "mcabutt.config.rotation.tooltip": "Tilt / angle of the buttocks.",
+  "mcabutt.config.physics": "Physics",
+  "mcabutt.config.physics.tooltip": "Enable simple bounce / jiggle when moving or jumping.",
+  "mcabutt.config.bounce": "Bounce Strength",
+  "mcabutt.config.bounce.tooltip": "How strong the jiggle is. Higher values look more exaggerated.",
+  "mcabutt.config.momentum": "Momentum",
+  "mcabutt.config.momentum.tooltip": "How long the bounce takes to settle.",
+  "mcabutt.config.show_in_armor": "Show In Armor",
+  "mcabutt.config.show_in_armor.tooltip": "When on, buttocks stay visible under leg armor that would normally hide them."
+}
